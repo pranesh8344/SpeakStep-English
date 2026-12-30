@@ -1,0 +1,42 @@
+{
+  "total": 5686,
+  "categories": [
+    {
+      "name": "Everyday English",
+      "count": 747
+    },
+    {
+      "name": "College & Research",
+      "count": 723
+    },
+    {
+      "name": "Teaching & Academic",
+      "count": 700
+    },
+    {
+      "name": "Technology & Online Learning",
+      "count": 720
+    },
+    {
+      "name": "Interviews & Career",
+      "count": 702
+    },
+    {
+      "name": "Meetings, Teamwork & Emails",
+      "count": 696
+    },
+    {
+      "name": "Business, Leadership & Clients",
+      "count": 699
+    },
+    {
+      "name": "Feelings, Travel & Social",
+      "count": 699
+    }
+  ],
+  "byLevel": {
+    "beginner": 2229,
+    "intermediate": 2062,
+    "advanced": 1395
+  }
+}

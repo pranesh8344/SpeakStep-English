@@ -1,0 +1,69 @@
+{
+  "total": 1200,
+  "beginner": 400,
+  "intermediate": 400,
+  "advanced": 400,
+  "contexts": [
+    {
+      "id": "college-class",
+      "name": "College Class & Lectures",
+      "nameTa": "கல்லூரி வகுப்பு மற்றும் விரிவுரைகள்",
+      "count": 120
+    },
+    {
+      "id": "professor-office-hour",
+      "name": "Professor Office Hours & Teaching",
+      "nameTa": "பேராசிரியர் வழிகாட்டல் & கற்பித்தல்",
+      "count": 120
+    },
+    {
+      "id": "study-group",
+      "name": "Study Group & Peer Learning",
+      "nameTa": "கூட்டுப் படிப்பு மற்றும் நண்பர்கள் குழு",
+      "count": 120
+    },
+    {
+      "id": "lab-project-review",
+      "name": "Lab & Project Review",
+      "nameTa": "ஆய்வகம் மற்றும் திட்ட மதிப்பாய்வு",
+      "count": 120
+    },
+    {
+      "id": "campus-events",
+      "name": "Campus Events & Clubs",
+      "nameTa": "கல்லூரி நிகழ்வுகள் மற்றும் மன்றங்கள்",
+      "count": 120
+    },
+    {
+      "id": "internship-prep",
+      "name": "Internship & Career Prep",
+      "nameTa": "பயிற்சிப் பணி (Internship) மற்றும் தொழில் தயாரிப்பு",
+      "count": 120
+    },
+    {
+      "id": "team-meetings",
+      "name": "Team Meetings & Updates",
+      "nameTa": "குழுக் கூட்டங்கள் மற்றும் பணி நிலைத் தகவல்கள்",
+      "count": 120
+    },
+    {
+      "id": "manager-checkin",
+      "name": "Manager Check-Ins & Reviews",
+      "nameTa": "மேலாளர் சந்திப்புகள் மற்றும் பணி மதிப்பீடு",
+      "count": 120
+    },
+    {
+      "id": "client-calls",
+      "name": "Client Calls & Customer Support",
+      "nameTa": "வாடிக்கையாளர் அழைப்புகள் மற்றும் சேவை",
+      "count": 120
+    },
+    {
+      "id": "job-interviews",
+      "name": "Job Interviews & Career Growth",
+      "nameTa": "வேலை நேர்காணல் மற்றும் தொழில் வளர்ச்சி",
+      "count": 120
+    }
+  ],
+  "skillsCount": 40
+}
